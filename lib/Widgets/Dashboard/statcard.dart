@@ -11,7 +11,7 @@ Widget buildStatCard(String title, String value, String sub, IconData icon, {boo
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          Icon(icon, color:  Colors.orange, size: 20.r),
+          Icon(icon, color:  Colors.red, size: 20.r),
           Text(title, style:  TextStyle(color: kTextColor, fontSize: 14.sp)),
           Text(value, style:  TextStyle(color: Colors.white, fontSize: 22.sp, fontWeight: FontWeight.bold)),
           Text(sub, style: TextStyle(color: isAlert ? Colors.redAccent : Colors.green, fontSize: 12.sp)),

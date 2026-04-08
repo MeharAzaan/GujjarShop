@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:untitled/Const%20/Colors.dart';
 import 'package:untitled/View/Dashboard.dart';
+import 'package:untitled/View/Inventry.dart';
 import 'package:untitled/View/POSBilling.dart';
+import 'package:untitled/View/Suppliers.dart';
 import 'package:untitled/View/sales.dart';
 
 class Mainscreen extends StatefulWidget {
@@ -62,7 +64,7 @@ class _MainscreenState extends State<Mainscreen> {
                 ),
               ),
             ),
-            Expanded(child: Sales()),
+            Expanded(child: Dashboard()),
           ],
         ),
       ),

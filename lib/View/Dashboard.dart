@@ -101,7 +101,7 @@ class _DashboardState extends State<Dashboard> {
                                    fontSize: 13.sp,
                                     fontWeight: FontWeight.w500,
                                               ),
-      // 5. Removes the "tap target" extra padding for a slim look
+                                              // 5. Removes the "tap target" extra padding for a slim look
                                                isDense: true, 
                                             items: ['Today', 'This Week', 'This Month'].map((String value) {
                                           return DropdownMenuItem<String>(
